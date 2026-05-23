@@ -244,7 +244,7 @@ class _AssignmentFormState extends State<_AssignmentForm> {
             Text('Asignar activo', style: Theme.of(context).textTheme.titleLarge),
             const SizedBox(height: 16),
             DropdownButtonFormField<int>(
-              value: _assetId,
+              initialValue: _assetId,
               decoration: const InputDecoration(labelText: 'Activo disponible'),
               items: availableAssets
                   .map(
@@ -258,7 +258,7 @@ class _AssignmentFormState extends State<_AssignmentForm> {
               onChanged: (value) => setState(() => _assetId = value),
             ),
             DropdownButtonFormField<int>(
-              value: _employeeId,
+              initialValue: _employeeId,
               decoration: const InputDecoration(labelText: 'Empleado'),
               items: widget.employees
                   .where((employee) => employee.id != null)

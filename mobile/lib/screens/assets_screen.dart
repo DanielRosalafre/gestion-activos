@@ -210,7 +210,7 @@ class _AssetFormState extends State<_AssetForm> {
               decoration: const InputDecoration(labelText: 'Valor compra'),
             ),
             DropdownButtonFormField<AssetStatus>(
-              value: _status,
+              initialValue: _status,
               decoration: const InputDecoration(labelText: 'Estado'),
               items: AssetStatus.values
                   .map((status) => DropdownMenuItem(
